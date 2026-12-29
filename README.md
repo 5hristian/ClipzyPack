@@ -18,6 +18,17 @@
 
 </div>
 
+## Supported games
+
+| Game | Console | Game version |
+| --- | --- | --- |
+| Advanced Warfare | PS4, PS5 | 1.24 |
+| Black Ops 1 | PS4, PS5 | 1.08 or 1.09 |
+| Ghosts | PS4, PS5 | 1.21 |
+| Modern Warfare 2 | Xbox 360 | Title Update 9 |
+
+On PS5 you need the PS4 version of the game.
+
 ## How to install
 
 ### PS4 (GoldHEN)
@@ -55,4 +66,9 @@
 
 ## Updates
 
-PS4 and PS5 update on their own when you load the pack. On Xbox, download the new one here.
+The pack updates itself on PS4, PS5 and Xbox 360. When you press Yes to load it, it downloads the new version, installs it and restarts. PS4 and PS5 restart the game, Xbox restarts the console.
+
+Your console needs to be connected to the internet. If an update fails, your current pack stays as it is.
+
+> [!NOTE]
+> **First time?** Download the pack here once and replace your old files. After that it updates itself.
