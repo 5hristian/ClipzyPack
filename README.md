@@ -1,9 +1,6 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://i.ibb.co/QFt0FymG/Pure-white-gothic-Clipzy-Pack-wordmark.png">
-  <img src="https://discord.gg/clipzy" alt="Clipzy Pack" width="560">
-</picture>
+<a href="https://discord.gg/clipzy"><img src="https://i.ibb.co/QFt0FymG/Pure-white-gothic-Clipzy-Pack-wordmark.png" alt="Clipzy Pack" width="560"></a>
 
 ### COD mod menus for PS4, PS5 and Xbox 360
 
@@ -11,7 +8,7 @@
 [![Downloads](https://img.shields.io/github/downloads/5hristian/ClipzyPack/total?label=Downloads&color=2ea043)](https://github.com/5hristian/ClipzyPack/releases)
 ![Consoles](https://img.shields.io/badge/Consoles-PS4%20%7C%20PS5%20%7C%20Xbox%20360-4E6B78)
 
-<img src="https://i.ibb.co/Y7FXvZVj/menus.png" alt="The AW, BO1, Ghosts and MW2 menus" width="820">
+<a href="https://discord.gg/clipzy"><img src="https://i.ibb.co/Y7FXvZVj/menus.png" alt="The AW, BO1, Ghosts and MW2 menus" width="820"></a>
 
 ## Download
 
