@@ -24,6 +24,7 @@
 | --- | --- | --- |
 | Advanced Warfare | PS4, PS5 | 1.24 |
 | Black Ops 1 | PS4, PS5 | 1.08 or 1.09 |
+| Black Ops 3 | PS4, PS5 | 1.33 |
 | Ghosts | PS4, PS5 | 1.21 |
 | Modern Warfare 2 | Xbox 360 | Title Update 9 |
 
